@@ -30,8 +30,8 @@ cnblogs：[Git和Github简单教程](http://www.cnblogs.com/schaepher/p/5561193.
 ### 3.3 循环处理：for
 ### 3.4 循环处理：while/do...while
 ### 3.5 结构体：struct
-成员变量   
-初始化   
+成员变量，初始化   
+扩展：[C++标准](http://www.360doc.com/content/15/0106/10/6959565_438565720.shtml)
 ## 4 C++基本概念：类class
 面向对象(Object Oriented,OO)思想：类class和对象object的概念，封装，继承，多态
 
