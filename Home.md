@@ -46,3 +46,6 @@ cnblogs：[Git和Github简单教程](http://www.cnblogs.com/schaepher/p/5561193.
 ## 继承
 
 ## 多态
+# 读书推荐
+## [浪潮之巅](http://yuedu.163.com/source/e5dd241a-122d-4a4a-b5cf-5a2dbe4fa871_4)
+## [史蒂夫·乔布斯传](https://yuedu.baidu.com/ebook/e36546052b160b4e767fcf86?pn=1&click_type=10010002)
