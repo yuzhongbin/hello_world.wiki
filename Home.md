@@ -18,6 +18,7 @@ cnblogs：[Git和Github简单教程](http://www.cnblogs.com/schaepher/p/5561193.
     int main(void)
     {
       std::cout << "hello world" << std::endl;
+      return 0;
     }
 
 ### 2.3 github社区编程：git clone, git commit, git push, git pull request
